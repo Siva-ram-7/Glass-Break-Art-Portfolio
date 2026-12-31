@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", "Playfair Display", Georgia, serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-obsidian: #07070c;
+  --color-peacock: #06b6d4;
+  --color-emerald-art: #10b981;
+  --color-saffron: #f59e0b;
+  --color-indigo-art: #6366f1;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #07070c;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #07070c;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #07070c;
+  color: #f1f5f9;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Custom thin dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07070c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(6, 182, 212, 0.45), rgba(99, 102, 241, 0.45));
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgba(6, 182, 212, 0.75), rgba(245, 158, 11, 0.75));
+}
+
+/* Glassmorphic base panel */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* Prismatic iridescent gradient border ring for profile */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+}
+
+/* Ambient floating mesh blobs */
+@keyframes blob-drift-1 {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(6vw, 4vh, 0) scale(1.1);
+  }
+  66% {
+    transform: translate3d(-4vw, 8vh, 0) scale(0.95);
+  }
+}
+
+@keyframes blob-drift-2 {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(-5vw, -6vh, 0) scale(1.08);
+  }
+  66% {
+    transform: translate3d(4vw, -3vh, 0) scale(0.92);
+  }
+}
+
+.animate-blob-1 {
+  animation: blob-drift-1 22s ease-in-out infinite;
+}
+
+.animate-blob-2 {
+  animation: blob-drift-2 26s ease-in-out infinite;
+}
+
+/* Prismatic border shimmer on card hover */
+.prismatic-card {
+  position: relative;
+  isolation: isolate;
+}
+
+.prismatic-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: linear-gradient(
+    135deg,
+    rgba(6, 182, 212, 0.85),
+    rgba(16, 185, 129, 0.75),
+    rgba(245, 158, 11, 0.85),
+    rgba(99, 102, 241, 0.85),
+    rgba(236, 72, 153, 0.75)
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.prismatic-card:hover::before {
+  opacity: 1;
+}
+
+/* Display typography helpers */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif-accent {
+  font-family: var(--font-serif);
+}
+
+/* Hero prismatic gradient text */
+.text-prism {
+  background: linear-gradient(
+    110deg,
+    #ffffff 0%,
+    #67e8f9 28%,
+    #6ee7b7 52%,
+    #fcd34d 76%,
+    #a5b4fc 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer-text 9s ease-in-out infinite;
+}
+
+@keyframes shimmer-text {
+  0%, 100% {
+    background-position: 0% center;
+  }
+  50% {
+    background-position: 100% center;
+  }
+}
+
+/* Subtle glass fracture line sheen */
+@keyframes fracture-pulse {
+  0%, 100% {
+    opacity: 0.22;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.animate-fracture {
+  animation: fracture-pulse 7s ease-in-out infinite;
+}
+
+/* Subtle film grain overlay */
+.noise-overlay {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+/* Instagram embed dark container polish */
+.instagram-embed-wrap iframe {
+  margin: 0 auto !important;
+  border-radius: 16px !important;
+  max-width: 100% !important;
+}

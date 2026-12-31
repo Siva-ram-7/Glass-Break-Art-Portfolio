@@ -1,0 +1,74 @@
+[
+  {
+    "id": "post-krishna-canvas",
+    "title": "Lord Krishna Vibrant Painting",
+    "category": "Devotional",
+    "type": "post",
+    "instagramUrl": "https://www.instagram.com/ponhari_arts/",
+    "thumbnail": "/images/krishna-painting.jpg",
+    "caption": "Vibrant hand-painted canvas featuring Lord Krishna with luminous peacock cyan, emerald green, royal indigo, and saffron gold brushwork.",
+    "size": "A3 Canvas",
+    "aspect": "tall",
+    "featured": true
+  },
+  {
+    "id": "post-thalapathy-glass",
+    "title": "Thalapathy Glass Portrait",
+    "category": "Portraits",
+    "type": "post",
+    "instagramUrl": "https://www.instagram.com/ponhari_arts/",
+    "thumbnail": "/images/hero-portrait-glass.jpg",
+    "caption": "Thousands of hand-stippled fractures on black safety glass bringing out iconic contrast, silver highlights, and cinematic depth.",
+    "size": "A3 Framed Glass",
+    "aspect": "tall",
+    "featured": true
+  },
+  {
+    "id": "post-balaji-glass",
+    "title": "Tirupati Balaji Glass Art",
+    "category": "Devotional",
+    "type": "post",
+    "instagramUrl": "https://www.instagram.com/ponhari_arts/",
+    "thumbnail": "/images/balaji-glass.jpg",
+    "caption": "Sacred Tirupati Balaji meticulously etched purely by hand-stippling dots into dark obsidian glass—designed to glow under warm rim lighting.",
+    "size": "A3 Framed Glass",
+    "aspect": "tall",
+    "featured": true
+  },
+  {
+    "id": "post-fortuner-glass",
+    "title": "Toyota Fortuner Glass Art",
+    "category": "Vehicles",
+    "type": "post",
+    "instagramUrl": "https://www.instagram.com/ponhari_arts/",
+    "thumbnail": "/images/fortuner-glass.jpg",
+    "caption": "Custom automotive etching capturing every reflection, headlight beam, and rugged contour of the Toyota Fortuner on obsidian glass.",
+    "size": "A3 Framed Glass",
+    "aspect": "square",
+    "featured": true
+  },
+  {
+    "id": "post-couple-glass",
+    "title": "Couple Custom Glass Portrait",
+    "category": "Portraits",
+    "type": "post",
+    "instagramUrl": "https://www.instagram.com/ponhari_arts/",
+    "thumbnail": "/images/couple-glass.jpg",
+    "caption": "A timeless keepsake wedding & anniversary gift—custom hand-stippled couple portrait carved forever inside framed glass.",
+    "size": "A3 Framed Glass",
+    "aspect": "square",
+    "featured": false
+  },
+  {
+    "id": "reel-stippling-process",
+    "title": "Behind the Fractures — Live Stippling Reel",
+    "category": "Custom",
+    "type": "reel",
+    "instagramUrl": "https://www.instagram.com/ponhari_arts/reels/",
+    "thumbnail": "/images/custom-glass-reel.jpg",
+    "caption": "Watch raw black safety glass transform dot-by-dot into sparkling light using a precision hand-stippling punch tool.",
+    "size": "Studio Process Reel",
+    "aspect": "tall",
+    "featured": false
+  }
+]
